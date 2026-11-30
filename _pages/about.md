@@ -29,6 +29,7 @@ Experience
 
 News
 ------
+* Nov. 2026: Preprint the <a href= "https://arxiv.org/abs/2611.29096">JEPA-Tuner</a>, a novel VLA fine-tuning framework for better representation learning and asynchronous execution.
 * Sep. 2026: Preprint the <a href= "https://arxiv.org/pdf/2609.32068">Tech report</a> finished in my summer internship about motion retargeting.
 * Sep. 2026: Received the IACS Doctoral Student Award, thank you <a href= "https://iacs.stonybrook.edu/">IACS</a>!
 * May 2026: Co-First author on a paper accepted by KDD 2026 on uncertainty-aware 3D graph generation!
