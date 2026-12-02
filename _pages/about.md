@@ -30,7 +30,7 @@ Experience
 News
 ------
 * Nov. 2026: Preprint the <a href= "https://arxiv.org/abs/2611.29096">JEPA-Tuner</a>, a novel VLA fine-tuning framework for better representation learning and asynchronous execution.
-* Sep. 2026: Preprint the <a href= "https://arxiv.org/pdf/2609.32068">Tech report</a> finished in my summer internship about motion retargeting.
+* Sep. 2026: Preprint the <a href= "https://arxiv.org/pdf/2609.32068">Tech report</a> finished in my summer internship in <a href= "https://www.autodesk.com/products?mktvar002=5656794|SEM|860853098|94832557848|kwd-15326526&utm_source=GGL&utm_medium=SEM&utm_campaign=GGL_DEC_Autodesk_AMER_US_eComm_SEM_BR_New_EX_0000_5656794_&utm_id=5656794&utm_term=kwd-15326526&mkwid=sC290fuwe|pcrid|592440564615|pkw|autodesk|pmt|e|pdv|c|slid||pgrid|94832557848|ptaid|kwd-15326526|pid|&utm_medium=cpc&utm_source=google&utm_campaign=GGL_DEC_Autodesk_AMER_US_eComm_SEM_BR_New_EX_ADSK_3360535_&utm_term=autodesk&utm_content=sC290fuwe|pcrid|592440564615|pkw|autodesk|pmt|e|pdv|c|slid||pgrid|94832557848|ptaid|kwd-15326526|&gad_source=1&gad_campaignid=860853098&gbraid=0AAAAADx7pE1R5CZFqCvcWwpvCYTkCHZJ_&gclid=CjwKCAiAlrXJBhBAEiwA-5pgws48UdAv64k7nbxPWWF25yvt0I4Z6tsj-scHRd-hTWad-mwA_Y-7cxoCrAUQAvD_BwE">Autodesk</a> about motion retargeting.
 * Sep. 2026: Received the IACS Doctoral Student Award, thank you <a href= "https://iacs.stonybrook.edu/">IACS</a>!
 * May 2026: Co-First author on a paper accepted by KDD 2026 on uncertainty-aware 3D graph generation!
 * March 2026: Pass the RPE and become a PhD candidate!
